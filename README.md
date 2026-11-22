@@ -34,7 +34,7 @@ My primary interests lie in backend development, API design, distributed systems
 - 💻 **Backend focus:** Java, Spring Boot, Spring Security, REST APIs, Hibernate, and distributed systems.
 - 🤖 **Exploring:** Generative AI, RAG pipelines, vector databases, and tool-using AI agents.
 - 🧠 **Problem solving:** 440+ problems solved on LeetCode.
-- 🌱 **Currently learning:** Designing reliable AI agents that interact with real-world backend systems.
+- 🌱 **Currently learning:** Designing reliable AI tools and agents that interact with real-world backend systems.
 - 📍 **Location:** Mumbai, India.
 
 ---
