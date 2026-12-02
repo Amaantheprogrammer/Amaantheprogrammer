@@ -12,7 +12,7 @@ Building secure systems, scalable APIs, and AI-powered applications.
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/amaantheprogrammer/">
-  <img src="https://img.shields.io/badge/LeetCode-440%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/LeetCode-450%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 <a href="mailto:amaancoatwala@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -33,7 +33,7 @@ My primary interests lie in backend development, API design, distributed systems
 - 🔭 **Currently building:** Swift Cart, an e-commerce ecosystem with a Java backend, React frontend, and Python-based AI assistant.
 - 💻 **Backend focus:** Java, Spring Boot, Spring Security, REST APIs, Hibernate, and distributed systems.
 - 🤖 **Exploring:** Generative AI, RAG pipelines, vector databases, and tool-using AI agents.
-- 🧠 **Problem solving:** 440+ problems solved on LeetCode.
+- 🧠 **Problem solving:** 450+ problems solved on LeetCode.
 - 🌱 **Currently learning:** Designing reliable AI tools and agents that interact with real-world backend systems.
 - 📍 **Location:** Mumbai, India.
 
@@ -170,7 +170,7 @@ My primary interests lie in backend development, API design, distributed systems
   <img src="https://leetcard.jacoblin.cool/amaantheprogrammer?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Profile" />
 </a>
 
-**440+ problems solved and continuously improving.**
+**450+ problems solved and continuously improving.**
 
 </div>
 
